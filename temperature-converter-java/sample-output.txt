@@ -1,0 +1,12 @@
+================================
+       TEMPERATURE CONVERTER
+================================
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Celsius to Kelvin
+4. Kelvin to Celsius
+5. Fahrenheit to Kelvin
+6. Kelvin to Fahrenheit
+Enter your choice (1-6): 1
+Enter the temperature: 37
+37.00 Celsius = 98.60 Fahrenheit
